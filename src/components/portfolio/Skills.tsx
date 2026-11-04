@@ -71,15 +71,7 @@ const groups = [
   },
   {
     name: "Integrations",
-    items: [
-      "Stripe",
-      "PayPal",
-      "Mapbox",
-      "Twilio",
-      "Pusher",
-      "Socket.io",
-      "Puppeteer",
-    ],
+    items: ["Stripe", "PayPal", "Mapbox", "Twilio", "Pusher", "Socket.io", "Puppeteer"],
   },
 ];
 
