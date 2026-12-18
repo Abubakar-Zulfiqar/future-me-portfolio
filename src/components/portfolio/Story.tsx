@@ -32,7 +32,7 @@ function Focus({
 const metrics = [
   { value: "4+", label: "Years shipping production software" },
   { value: "10,000+", label: "Monthly users on AI pipelines I built" },
-  { value: "18", label: "Production systems shipped" },
+  { value: "28", label: "Production systems shipped" },
   { value: "2", label: "UAE government AI platforms" },
 ];
 
@@ -62,7 +62,7 @@ export function Story() {
           <Focus delay={0.12} className="scrim legible">
             <p className="mx-auto mt-6 max-w-[48ch] text-base leading-relaxed text-ink-muted sm:text-lg">
               Multi-agent orchestration, RAG over pgvector and real-time pipelines, running in
-              production for governments and startups.
+              production for the UAE government and startups.
             </p>
           </Focus>
           <div className="flex-1" />

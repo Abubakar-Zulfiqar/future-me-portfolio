@@ -49,9 +49,9 @@ const featured: Featured[] = [
     flow: [
       { title: "Request", detail: "Chat or ReactFlow workflow editor" },
       { title: "Orchestrator", detail: "Detects complex tasks, routes them" },
-      { title: "Role agents", detail: "32 function-calling tools" },
+      { title: "Role agents", detail: "Work through OpenAI function calling" },
       { title: "RAG knowledge base", detail: "Docs chunked, embedded, searched in pgvector" },
-      { title: "7 connected apps", detail: "OAuth integrations, scheduled analyzers" },
+      { title: "7 connected apps", detail: "Gmail to WhatsApp, with scheduled analyzers" },
     ],
   },
   {
@@ -81,6 +81,17 @@ type Project = {
 };
 
 const more: Project[] = [
+  {
+    name: "Humentra",
+    tag: "AI-native HCM, multi-tenant",
+    summary:
+      "Human capital platform covering the employee lifecycle from hiring to succession, in English and Arabic.",
+    details:
+      "Job adverts, CV parsing, AI prescreening and avatar interviews, assessments, offers, contracts and onboarding, plus an internal talent marketplace, capacity planning, org design and succession cycles. Separate Python services behind one gateway handle document parsing, OCR, skill extraction, candidate matching and interview scoring.",
+    impact:
+      "Recruitment, onboarding, growth and succession planning in one system with a shared skills model.",
+    stack: ["NestJS", "Vue 3", "PostgreSQL", "FastAPI", "HeyGen", "Azure"],
+  },
   {
     name: "AI-Powered LMS",
     tag: "SaaS, multi-tenant",
@@ -172,6 +183,26 @@ const more: Project[] = [
     impact: "Replaced paper billing and manual stock tracking with a real-time dashboard.",
     stack: ["Laravel", "Livewire", "MySQL", "Twilio"],
   },
+  {
+    name: "Flange Management System",
+    tag: "Industrial inspection, offline-first",
+    summary:
+      "Inspection and quality control for flange joints, with a Flutter app that keeps working without a signal.",
+    details:
+      "Inspectors scan a joint’s barcode and record each stage with photos and digital sign-offs, stored locally and synced later. The web dashboard covers the joint register, crews and devices, non-conformance reports, change approvals, audit logs and scheduled exports. Backed by about 110 Jest test cases.",
+    impact: "One traceable record for every joint, from opening to final sign-off.",
+    stack: ["NestJS", "PostgreSQL", "Vue 3", "Flutter", "Docker"],
+  },
+  {
+    name: "Momo Dairy",
+    tag: "Delivery and subscriptions",
+    summary:
+      "Ordering and delivery for a Lahore dairy: customer storefront, manager dashboard and driver app.",
+    details:
+      "Customers place one-time orders or recurring milk subscriptions. The system generates each day’s deliveries, tracks drivers live, and covers stock movements, a customer ledger with payments and reminders, complaints, reports and an audit trail. Backed by about 300 API test cases against a real database.",
+    impact: "Daily driver rounds are built automatically instead of by hand.",
+    stack: ["NestJS", "Next.js", "PostgreSQL", "Socket.io", "Docker"],
+  },
 ];
 
 const sites = [
@@ -180,6 +211,36 @@ const sites = [
     what: "UK car-mod store and dealer portal",
     stack: "Next.js, MySQL, PayPal",
     url: "https://exclusivecustoms.co.uk",
+  },
+  {
+    name: "Roller Mate",
+    what: "Skip bin booking and payments for a business in Bendigo, Australia",
+    stack: "NestJS, React, Stripe",
+  },
+  {
+    name: "Tailak Madrid",
+    what: "Bilingual headless Shopify store for handmade rugs",
+    stack: "Next.js, Shopify, Cloudflare",
+  },
+  {
+    name: "Kalash Heritage",
+    what: "Carpet store with pricing in six currencies",
+    stack: "Next.js, TypeORM, PostgreSQL",
+  },
+  {
+    name: "Nova Strategic Sourcing",
+    what: "Corporate site with a custom CMS and full change history",
+    stack: "Astro, NestJS, PostgreSQL",
+  },
+  {
+    name: "Saddam Burger",
+    what: "Online ordering with a menu synced from the POS",
+    stack: "Next.js, Leaflet, VincPOS",
+  },
+  {
+    name: "Aslase.com",
+    what: "Company site with career forms and CV uploads",
+    stack: "Nuxt 3, AWS Amplify, Docker",
   },
   {
     name: "Airbooking",
@@ -270,6 +331,7 @@ const clusters = [
   {
     title: "AI and government platforms",
     names: [
+      "Humentra",
       "AI-Powered LMS",
       "NEP, UAE National Experts Program",
       "AI Assessment Platform",
@@ -278,9 +340,12 @@ const clusters = [
   },
   {
     title: "Transport and logistics",
-    names: ["UK Transportation Platform", "UK Taxi Management System"],
+    names: ["UK Transportation Platform", "UK Taxi Management System", "Momo Dairy"],
   },
-  { title: "Enterprise systems", names: ["Enterprise ERP", "HR & Payroll System", "Triangle POS"] },
+  {
+    title: "Enterprise systems",
+    names: ["Enterprise ERP", "HR & Payroll System", "Triangle POS", "Flange Management System"],
+  },
 ];
 
 function ProjectItem({ p }: { p: Project }) {
@@ -317,7 +382,7 @@ export function Projects() {
     <Section
       id="projects"
       title="Selected work"
-      intro="Production systems for governments, startups and enterprises across the UAE, UK and Pakistan."
+      intro="Systems built for the UAE government, startups and enterprises, with clients in the UAE, UK, Pakistan, Australia and Spain."
     >
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         <Reveal className="lg:col-span-2">
@@ -340,7 +405,7 @@ export function Projects() {
           className="inline-flex min-h-6 items-center gap-2 text-sm text-ink-subtle transition-colors hover:text-ink"
         >
           <FileTextIcon className="size-4" aria-hidden="true" />
-          All 18 case studies (PDF)
+          All 31 projects (PDF)
         </a>
       </div>
       <div className="mt-8 space-y-12">

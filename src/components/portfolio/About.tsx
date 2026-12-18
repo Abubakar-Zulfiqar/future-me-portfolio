@@ -43,7 +43,8 @@ export function About() {
           <Reveal className="space-y-6">
             <p className="text-xl leading-[1.45] tracking-[-0.01em] text-ink md:text-2xl">
               I’m Mian Muhammad Abubakar, a software engineer who ships production systems for
-              startups, governments and enterprises across the UK, UAE and Pakistan.
+              startups, enterprises and the UAE government, with clients in the UK, UAE, Pakistan,
+              Australia and Spain.
             </p>
             <p className="max-w-[65ch] text-base leading-relaxed text-ink-muted">
               I work across multi-agent AI orchestration, retrieval-augmented generation, real-time

@@ -73,6 +73,7 @@ const groups = [
     name: "Integrations",
     items: ["Stripe", "PayPal", "Mapbox", "Twilio", "Pusher", "Socket.io", "Puppeteer"],
   },
+  { name: "Testing", items: ["Jest", "Vitest", "PHPUnit", "Unit and integration suites"] },
 ];
 
 export function Skills() {
@@ -82,12 +83,12 @@ export function Skills() {
       title="Stack"
       intro="The tools behind the systems above, grouped by layer."
     >
-      <div className="grid grid-cols-2 gap-px overflow-hidden rounded-[var(--radius-media)] border border-[var(--glass-border)] bg-[var(--glass-border)] shadow-[var(--glass-shadow)] lg:grid-cols-4">
+      <div className="grid grid-cols-2 gap-px overflow-hidden rounded-[var(--radius-media)] border border-[var(--glass-border)] bg-[var(--glass-border)] shadow-[var(--glass-shadow)] lg:grid-cols-3">
         {groups.map((g, i) => (
           <Reveal
             key={g.name}
-            delay={(i % 4) * 0.06}
-            className="min-w-0 bg-bg/75 p-4 backdrop-blur-xl sm:p-6"
+            delay={(i % 3) * 0.06}
+            className="min-w-0 bg-bg/75 p-4 backdrop-blur-xl last:col-span-2 sm:p-6 lg:last:col-span-1"
           >
             <h3 className="text-sm font-medium text-ink">{g.name}</h3>
             <ul className="mt-4 space-y-2">

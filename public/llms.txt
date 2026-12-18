@@ -1,6 +1,6 @@
 # Mian Muhammad Abubakar
 
-> Personal portfolio of Mian Muhammad Abubakar — a software engineer based in Lahore, Pakistan, building production-grade full-stack and AI-powered SaaS platforms (multi-agent orchestration, RAG, real-time systems) for clients across the UK, UAE, and Pakistan.
+> Personal portfolio of Mian Muhammad Abubakar — a software engineer based in Lahore, Pakistan, building production-grade full-stack and AI-powered SaaS platforms (multi-agent orchestration, RAG, real-time systems) for clients in the UK, UAE, Pakistan, Australia, and Spain.
 
 ## Pages
 

@@ -21,7 +21,7 @@ export const documents = [
   {
     k: "projects",
     title: "Projects",
-    desc: "18 case studies",
+    desc: "31 projects",
     href: projectsPdf,
     file: "Mian_Abubakar_Projects.pdf",
   },

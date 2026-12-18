@@ -9,8 +9,8 @@ const jobs = [
     bullets: [
       "Sole full-stack developer on Mawaheb, the UAE government talent platform: AI-generated assessments, real-time avatar interviews over WebRTC, and a Skills Observatory dashboard.",
       "Built a multi-agent orchestration layer that routes tasks to role-specific agents, with RAG over user documents on PostgreSQL and pgvector.",
-      "Shipped an AI screening pipeline for a hiring SaaS serving 10,000+ monthly users, cutting candidate evaluation from days to minutes.",
-      "Delivered an AI LMS of 27 NestJS services and the UAE National Experts Program assessment pipeline, and added a Redis distributed lock so AI scoring runs once across replicas.",
+      "Shipped an AI screening pipeline for a hiring SaaS serving 10,000+ monthly users, cutting candidate evaluation from days to minutes, with a Redis distributed lock so scoring runs once across replicas.",
+      "Delivered an AI LMS of 27 NestJS services and the UAE National Experts Program assessment pipeline.",
     ],
   },
   {
@@ -32,7 +32,7 @@ const jobs = [
     bullets: [
       "Built 12 integrated ERP modules on Laravel, Vue and SQL Server for 5 housing societies, reducing manual work by 70%.",
       "Automated payroll for 1,000+ employees with biometric attendance and T-SQL stored procedures, 60% faster.",
-      "Delivered a POS for automotive shops and client e-commerce, booking and corporate sites, including a WebGL 3D tour, as sole developer.",
+      "Delivered a POS for automotive shops and, as sole developer, client e-commerce, booking and corporate sites, including a WebGL 3D tour.",
     ],
   },
   {
