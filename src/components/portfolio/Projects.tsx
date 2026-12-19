@@ -207,65 +207,88 @@ const more: Project[] = [
 
 const sites = [
   {
-    name: "Exclusive Customs",
-    what: "UK car-mod store and dealer portal",
-    stack: "Next.js, MySQL, PayPal",
-    url: "https://exclusivecustoms.co.uk",
-  },
-  {
     name: "Roller Mate",
     what: "Skip bin booking and payments for a business in Bendigo, Australia",
     stack: "NestJS, React, Stripe",
+    url: "https://roller-mate.com.au",
+  },
+  {
+    name: "Blackbox Notetaker",
+    what: "Real-time AI call assistant for Mac and Windows, with its website and billing",
+    stack: "Python, PyQt6, Next.js, Firebase",
+    url: "https://blackboxnote.com",
   },
   {
     name: "Tailak Madrid",
     what: "Bilingual headless Shopify store for handmade rugs",
     stack: "Next.js, Shopify, Cloudflare",
+    url: "https://www.tailak.es",
+  },
+  {
+    name: "Vesmir Code",
+    what: "AI development agency site with a scroll-driven particle story",
+    stack: "Next.js, React, TypeScript",
+    url: "https://vesmircode.com",
   },
   {
     name: "Kalash Heritage",
     what: "Carpet store with pricing in six currencies",
     stack: "Next.js, TypeORM, PostgreSQL",
+    url: "https://kalashheritage.com",
   },
   {
     name: "Nova Strategic Sourcing",
     what: "Corporate site with a custom CMS and full change history",
     stack: "Astro, NestJS, PostgreSQL",
+    url: "https://www.novastrategicsourcing.com",
   },
   {
-    name: "Saddam Burger",
-    what: "Online ordering with a menu synced from the POS",
-    stack: "Next.js, Leaflet, VincPOS",
+    name: "Perth Garden Lights",
+    what: "Interactive prototype: scenes that shift from day to night, plus a demo admin",
+    stack: "React, Vite, Motion",
+    url: "https://pgl-prototype-3.vercel.app",
+  },
+  {
+    name: "Lion Drive Realty",
+    what: "Website redesign for a Texas real estate brokerage",
+    stack: "React, Vite, Motion",
+    url: "https://liondrive-realty.vercel.app",
   },
   {
     name: "Aslase.com",
     what: "Company site with career forms and CV uploads",
     stack: "Nuxt 3, AWS Amplify, Docker",
+    url: "https://www.aslase.com",
   },
   {
     name: "Airbooking",
     what: "Flight and hotel booking with live inventory",
     stack: "Nuxt, Laravel, Stripe",
+    url: "https://www.airbooking.com",
   },
   {
     name: "BreeO",
     what: "Direct-to-consumer store with content hub",
     stack: "React, Laravel, MySQL",
+    url: "https://breeo.com.pk",
   },
   {
     name: "SA Systems",
-    what: "Corporate site with a custom CMS, still live",
+    what: "Corporate site with a custom CMS",
     stack: "Next.js, Laravel",
+    url: "https://www.sasystems.solutions",
   },
   {
     name: "SA Gardens",
     what: "Housing society site with a WebGL 3D tour",
     stack: "React, three-fiber",
+    url: "https://sagardens.net",
   },
   {
     name: "Stond",
-    what: "Showcase site for a flooring company (retired)",
-    stack: "React, Bootstrap",
+    what: "Showcase site for a stone and marble brand",
+    stack: "React",
+    url: "https://stond.space",
   },
 ];
 
@@ -426,11 +449,11 @@ export function Projects() {
       </div>
 
       <h3 className="mt-20 text-xl font-semibold tracking-[-0.015em] text-ink">
-        Websites for clients
+        Websites and products
       </h3>
       <ul
         tabIndex={0}
-        aria-label="Websites built for clients, scrolls horizontally"
+        aria-label="Websites and products, scrolls horizontally"
         className="-mx-4 mt-6 flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain px-4 pb-3 sm:-mx-6 sm:px-6 lg:mx-0 lg:px-0"
       >
         {sites.map((s) => (
@@ -439,19 +462,15 @@ export function Projects() {
             {...spotlightHandlers(4)}
             className="panel spotlight w-[260px] shrink-0 snap-start rounded-[var(--radius-card)] p-5 sm:w-[300px]"
           >
-            {s.url ? (
-              <a
-                href={s.url}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1 text-base font-medium text-ink hover:text-accent-text"
-              >
-                {s.name}
-                <ArrowTopRightIcon className="size-3.5" aria-hidden="true" />
-              </a>
-            ) : (
-              <p className="text-base font-medium text-ink">{s.name}</p>
-            )}
+            <a
+              href={s.url}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1 text-base font-medium text-ink hover:text-accent-text"
+            >
+              {s.name}
+              <ArrowTopRightIcon className="size-3.5" aria-hidden="true" />
+            </a>
             <p className="mt-1.5 text-sm leading-snug text-ink-subtle">{s.what}</p>
             <p className="mt-3 font-mono text-xs text-ink-subtle">{s.stack}</p>
           </li>
